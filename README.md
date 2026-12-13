@@ -21,8 +21,8 @@ A Python-based Discord self-bot (`discord.py-self`) designed to automatically jo
 
 1. **Clone the Repository**
    ```bash
-   git clone [https://github.com/](https://github.com/)<your-username>/discord-stream-watcher.git
-   cd discord-stream-watcher
+   git clone [https://github.com/memor1ess/autowatch-stream-discord.git](https://github.com/memor1ess/autowatch-stream-discord.git)
+   cd autowatch-stream-discord
    ```
 
 2. **Install Dependencies**
