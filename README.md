@@ -48,12 +48,3 @@ A Python-based Discord self-bot (`discord.py-self`) designed to automatically jo
    ```bash
    python main.py
    ```
-
-## Commands
-
-Send these commands in any Discord text channel using the account running the bot:
-
-| Command | Description |
-| :--- | :--- |
-| `!watch <channel_id>` | Moves the bot to the specified voice channel and starts watching livestreams inside it. |
-| `!leave` | Disconnects the bot from the voice channel and stops automatic monitoring. |

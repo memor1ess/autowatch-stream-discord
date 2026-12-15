@@ -105,25 +105,6 @@ class StreamWatcherBot(discord.Client):
         ):
             await self.stop_watching(current_vc.guild.id, current_vc.id, member.id)
 
-    async def on_message(self, message):
-        if message.author != self.user:
-            return
-
-        if message.content.startswith("!watch"):
-            parts = message.content.split()
-            if len(parts) == 2 and parts[1].isdigit():
-                channel = self.get_channel(int(parts[1]))
-                if isinstance(channel, discord.VoiceChannel):
-                    self.target_channel_id = channel.id
-                    await self.join_and_scan(channel)
-
-        elif message.content == "!leave":
-            self.target_channel_id = None
-            self.active_streams.clear()
-            for vc in self.voice_clients:
-                await vc.disconnect(force=True)
-            print("[VOICE] Keluar dari voice channel")
-
 
 client = StreamWatcherBot()
 client.run(TOKEN)
