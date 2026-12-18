@@ -41,6 +41,8 @@ A Python-based Discord self-bot (`discord.py-self`) designed to automatically jo
    ```env
    DISCORD_TOKEN=your_discord_account_token_here
    TARGET_CHANNEL_ID=your_voice_id_here
+   ALLOWED_USER_ID=your_user_id
+   ALLOWED_ROLE_ID=your_role_id
    ```
    *Note: Set `TARGET_CHANNEL_ID` to `0` or leave it blank if you only want to control the bot manually via commands.*
 
