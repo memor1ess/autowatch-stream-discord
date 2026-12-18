@@ -55,14 +55,14 @@ A Python-based Discord self-bot (`discord.py-self`) designed to automatically jo
 
 | Command | Description |
 | :--- | :--- |
-| `!join` | Joins the voice channel you are currently in (in a server). If you are not in a voice channel or send it via DM, displays a numbered list of accessible voice channels to choose from. |
+| `!join` | Joins the voice channel you are currently in a server. |
 | `!leave` | Stops watching all active livestreams, disables auto-rejoin, and disconnects the bot from the voice channel. |
 
 ### How Commands Work
 
 * **`!join`:**
   * **When run inside a server while you are in a voice channel:** The bot immediately connects to your current voice channel (self-muted and self-deafened), updates it's target channel for auto-rejoin, and starts watching any active or newly started Go Live streams. No reply message is sent.
-* **`!leave`:** The bot disconnects from voice. No reply message is sent.
+* **`!leave`:** Stops watching all active streams, disconnects from the voice channel, and disables auto-rejoin so the bot stays out until you run `!join` again. No reply message is sent. 
 
 ### Command Permissions (DM vs Server)
 
